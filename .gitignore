@@ -1,0 +1,5 @@
+.venv/
+затем/
+__pycache__/
+*.py[cod]
+*.zip

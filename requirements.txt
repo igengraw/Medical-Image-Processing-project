@@ -1,0 +1,10 @@
+# Week 1
+medmnist
+numpy
+opencv-python
+matplotlib
+# Week 2 (HOG + SVM, CNN, summary table)
+scikit-learn
+scikit-image
+pandas
+# CNN: install PyTorch separately from https://pytorch.org/get-started/locally/

@@ -1,0 +1,23 @@
+{
+  "28": {
+    "clip_limit": 3.0,
+    "tile_grid": [
+      2,
+      2
+    ]
+  },
+  "64": {
+    "clip_limit": 4.0,
+    "tile_grid": [
+      2,
+      2
+    ]
+  },
+  "128": {
+    "clip_limit": 3.0,
+    "tile_grid": [
+      7,
+      7
+    ]
+  }
+}
